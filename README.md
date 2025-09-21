@@ -2,7 +2,13 @@
 
 A modern, responsive React dashboard for managing school payments and transactions. Built with React, Vite, and Tailwind CSS.
 
-## 🌟 Features
+## Live Demo
+- **Frontend**: [https://school-payment-system-frontend.vercel.app](https://school-payment-system-frontend.vercel.app)
+- **Backend API**: [https://school-payment-system-backend.onrender.com](https://school-payment-system-backend.onrender.com)
+
+---
+
+## Features
 
 - **Modern UI/UX** - Clean, responsive design with dark mode support
 - **Real-time Data** - Live transaction updates and status checking
@@ -14,7 +20,7 @@ A modern, responsive React dashboard for managing school payments and transactio
 - **Export Functionality** - Download transaction reports
 - **Status Tracking** - Real-time payment status checking
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - **React 18** - Modern React with hooks
 - **Vite** - Lightning-fast build tool
@@ -24,13 +30,13 @@ A modern, responsive React dashboard for managing school payments and transactio
 - **Lucide React** - Beautiful icon library
 - **date-fns** - Modern date utility library
 
-## 📋 Prerequisites
+## Prerequisites
 
 - Node.js (v16 or higher)
 - npm or yarn
 - Backend API running (see backend documentation)
 
-## ⚡ Quick Start
+## Quick Start
 
 ### 1. Clone and Install
 ```bash
@@ -47,7 +53,7 @@ VITE_API_URL=http://localhost:5000/api
 
 For production:
 ```env
-VITE_API_URL=https://your-backend-api.com/api
+VITE_API_URL=https://school-payment-system-backend.onrender.com/api
 ```
 
 ### 3. Development Mode
@@ -65,7 +71,16 @@ npm run build
 npm run preview
 ```
 
-## 📁 Project Structure
+## Available Scripts
+
+```bash
+npm run dev        # Start development server
+npm run build      # Build for production
+npm run preview    # Preview production build
+npm run lint       # Lint code (if configured)
+```
+
+## Project Structure
 
 ```
 src/
@@ -90,7 +105,7 @@ src/
 └── index.css                   # Global styles with Tailwind
 ```
 
-## 🎨 UI Components
+## UI Components
 
 ### Layout System
 - **Responsive sidebar** - Collapsible navigation for mobile
@@ -108,7 +123,7 @@ src/
 - **Multi-select filters** - Advanced filtering options
 - **Form validation** - Client-side input validation
 
-## 🔑 Authentication
+## Authentication
 
 The app uses JWT-based authentication:
 
@@ -129,7 +144,7 @@ The app uses JWT-based authentication:
    User: user@school.com / password123
    ```
 
-## 📱 Pages Overview
+## Pages Overview
 
 ### 1. Dashboard (`/`)
 - **Overview statistics** - Total transactions, success rate, revenue
@@ -153,11 +168,11 @@ The app uses JWT-based authentication:
 - **Detailed status** - Complete transaction information
 - **Real-time updates** - Refresh to get latest status
 
-## 🎛 Features Deep Dive
+## Features Deep Dive
 
 ### Advanced Table Features
 - **Column sorting** - Click headers to sort ascending/descending
-- **Hover effects** - Smooth animations on row hover (as requested)
+- **Hover effects** - Smooth animations on row hover
 - **Responsive columns** - Adaptive layout for different screen sizes
 - **Loading skeletons** - Smooth loading placeholders
 
@@ -172,7 +187,7 @@ The app uses JWT-based authentication:
 - **Local state** - Component-specific data management
 - **API integration** - Seamless backend communication
 
-## 🎨 Styling & Theming
+## Styling & Theming
 
 ### Tailwind CSS Classes
 The project uses custom Tailwind utilities:
@@ -199,7 +214,7 @@ The project uses custom Tailwind utilities:
 - **Toggle switch** - Manual dark/light mode switching
 - **Consistent theming** - All components support both modes
 
-## 📊 Data Handling
+## Data Handling
 
 ### API Integration
 ```javascript
@@ -232,7 +247,7 @@ formatDate(new Date()) // 23 Apr 2024, 14:30
 formatDateShort(new Date()) // 23 Apr 2024
 ```
 
-## 🚀 Performance Optimizations
+## Performance Optimizations
 
 ### Code Splitting
 - **Lazy loading** - Components loaded on demand
@@ -247,7 +262,7 @@ formatDateShort(new Date()) // 23 Apr 2024
 - **Token persistence** - Authentication state maintained
 - **API response caching** - Reduces redundant requests
 
-## 🔧 Development Guidelines
+## Development Guidelines
 
 ### Code Style
 - **ES6+ features** - Modern JavaScript syntax
@@ -278,37 +293,38 @@ const ComponentName = ({ prop1, prop2 }) => {
 export default ComponentName;
 ```
 
-## 🌐 Deployment
+## Deployment
 
-### Build for Production
-```bash
-npm run build
+### Vercel Deployment (Current Setup)
+
+**Environment Variables for Production:**
+```env
+VITE_API_URL=https://school-payment-system-backend.onrender.com/api
 ```
 
-### Deploy to Netlify
+**Deployment Steps:**
+1. Connect GitHub repository to Vercel
+2. Set environment variables in Vercel dashboard
+3. Configure build settings:
+   - Build command: `npm run build`
+   - Output directory: `dist`
+4. Deploy automatically on push to main branch
+
+### Alternative Deployment Options
+
+#### Netlify
 1. Build the project: `npm run build`
 2. Drag `dist` folder to Netlify
 3. Set environment variables in Netlify dashboard
 
-### Deploy to Vercel
-```bash
-npm install -g vercel
-vercel --prod
-```
-
-### Deploy to AWS Amplify
+#### AWS Amplify
 1. Connect GitHub repository
 2. Set build commands:
    - Build command: `npm run build`
    - Publish directory: `dist`
 3. Add environment variables
 
-### Environment Variables for Production
-```env
-VITE_API_URL=https://your-production-api.com/api
-```
-
-## 🧪 Testing
+## Testing
 
 ### Manual Testing Checklist
 - [ ] Login/logout functionality
@@ -322,12 +338,12 @@ VITE_API_URL=https://your-production-api.com/api
 - [ ] Error handling
 
 ### Browser Compatibility
-- ✅ Chrome (latest)
-- ✅ Firefox (latest)
-- ✅ Safari (latest)
-- ✅ Edge (latest)
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
 
-## 📱 Mobile Responsiveness
+## Mobile Responsiveness
 
 ### Breakpoints
 - **sm**: 640px and up
@@ -341,7 +357,7 @@ VITE_API_URL=https://your-production-api.com/api
 - **Responsive tables** - Horizontal scrolling for data tables
 - **Optimized forms** - Mobile-friendly input fields
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -356,8 +372,8 @@ VITE_API_URL=https://your-production-api.com/api
    - Verify backend JWT configuration
 
 3. **Build Errors**
-   - Delete node_modules and reinstall
-   - Check for outdated dependencies
+   - Delete node_modules and reinstall: `rm -rf node_modules package-lock.json && npm install`
+   - Check for outdated dependencies: `npm audit`
    - Verify Node.js version compatibility
 
 4. **Styling Issues**
@@ -365,7 +381,12 @@ VITE_API_URL=https://your-production-api.com/api
    - Check for conflicting CSS rules
    - Verify PostCSS configuration
 
-## 📈 Future Enhancements
+5. **Vercel Deployment Issues**
+   - Check build logs in Vercel dashboard
+   - Verify environment variables are set
+   - Ensure build command and output directory are correct
+
+## Future Enhancements
 
 ### Planned Features
 - **Real-time notifications** - WebSocket integration
@@ -379,7 +400,7 @@ VITE_API_URL=https://your-production-api.com/api
 - **Image optimization** - Lazy loading and compression
 - **Bundle optimization** - Tree shaking and code splitting
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create feature branch: `git checkout -b feature/amazing-feature`
@@ -393,30 +414,12 @@ VITE_API_URL=https://your-production-api.com/api
 - Test on multiple screen sizes
 - Ensure accessibility compliance
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🆘 Support
+## Support
 
 For support and questions:
 - Create an issue in the GitHub repository
-- Email: support@yourapp.com
-- Documentation: Check the inline code comments
+- Check the inline code comments for documentation
 
 ---
 
-**Made with ❤️ for School Payment Management**
-
-## Screenshots
-
-### Dashboard
-![Dashboard Overview](screenshots/dashboard.png)
-
-### Transactions Table
-![Transactions with Filters](screenshots/transactions.png)
-
-### Mobile View
-![Mobile Responsive](screenshots/mobile.png)
-
-*Note: Add actual screenshots to `/screenshots/` directory*
+**Built for School Payment Management System**
